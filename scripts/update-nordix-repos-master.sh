@@ -62,8 +62,8 @@ declare -A OVERRIDE_BRANCHES=(
     [metal3-io/baremetal-operator]="main release-0.13 release-0.14 release-0.15"
     [metal3-io/cluster-api-provider-metal3]="main release-1.13 release-1.14 release-1.15"
     [metal3-io/ip-address-manager]="main release-1.13 release-1.14 release-1.15"
-    [metal3-io/ironic-image]="main release-35.0 release-37.0 release-38.0 release-39.0"
-    [metal3-io/ironic-standalone-operator]="main release-0.10 release-0.11 release-0.12"
+    [metal3-io/ironic-image]="main release-35.0 release-37.0 release-38.0 release-39.0 release-40.0"
+    [metal3-io/ironic-standalone-operator]="main release-0.10 release-0.11 release-0.12 release-0.13"
 )
 
 FAILED=0
